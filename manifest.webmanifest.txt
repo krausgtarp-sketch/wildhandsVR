@@ -1,0 +1,11 @@
+
+{
+  "name": "WILDHANDS: The Lost Island",
+  "short_name": "WILDHANDS",
+  "start_url": "https://krausgtarp-sketch.github.io/wildhandsVR/",
+  "scope": "https://krausgtarp-sketch.github.io/wildhandsVR/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#fff3d6",
+  "theme_color": "#ff7a1a"
+}
